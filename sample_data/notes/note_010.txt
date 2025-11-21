@@ -1,0 +1,29 @@
+Patient: Patricia Moore
+Date: 2024-02-10
+
+Chief Complaint: Anxiety and depression
+
+History of Present Illness:
+40-year-old female reporting increased anxiety and low mood for 3 months.
+Difficulty sleeping, decreased appetite, and loss of interest in activities.
+No suicidal ideation. Life stressors include work and family issues.
+
+Physical Examination:
+- Vital signs: Within normal limits
+- Mental status: Cooperative, appropriate affect
+- PHQ-9 score: 16 (moderately severe depression)
+- GAD-7 score: 14 (moderate anxiety)
+
+Diagnosis: Major Depressive Disorder with Anxiety
+
+Treatment:
+- Prescribed Sertraline 50mg daily
+- Referred to therapy/counseling
+- Discussed sleep hygiene
+- Provided mental health resources
+
+Follow-up:
+- Return in 2 weeks to monitor medication response
+- Safety plan established
+- Encouraged to call if symptoms worsen
+- Consider dose adjustment at follow-up

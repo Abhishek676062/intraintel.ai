@@ -1,0 +1,27 @@
+Patient: Emily Davis
+Date: 2024-01-22
+
+Chief Complaint: Migraine headaches
+
+History of Present Illness:
+34-year-old female with history of migraines, experiencing increased frequency.
+Reports 2-3 severe headaches per week, lasting 6-8 hours.
+Photophobia and nausea present during episodes.
+
+Physical Examination:
+- Vital signs: Normal
+- Neurological exam: Intact, no focal deficits
+- Fundoscopic exam: Normal
+
+Diagnosis: Chronic Migraine
+
+Treatment:
+- Prescribed Sumatriptan 50mg for acute episodes
+- Started prophylactic therapy with Propranolol 40mg twice daily
+- Advised to maintain headache diary
+- Recommended stress reduction techniques
+
+Follow-up:
+- Return in 1 month to assess treatment efficacy
+- Consider referral to neurology if no improvement
+- Advised to avoid known triggers

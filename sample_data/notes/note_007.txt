@@ -1,0 +1,28 @@
+Patient: David Martinez
+Date: 2024-02-01
+
+Chief Complaint: Asthma exacerbation
+
+History of Present Illness:
+36-year-old male with history of asthma, presenting with worsening symptoms.
+Increased wheezing and shortness of breath for 2 days.
+Usually well-controlled with current medications.
+
+Physical Examination:
+- Respiratory Rate: 24/min
+- Oxygen Saturation: 94% on room air
+- Lung exam: Bilateral wheezing, prolonged expiratory phase
+- Peak flow: 65% of personal best
+
+Diagnosis: Acute Asthma Exacerbation
+
+Treatment:
+- Albuterol nebulizer treatment in office
+- Prescribed Prednisone 40mg daily for 5 days
+- Increased Albuterol inhaler to 2 puffs every 4 hours as needed
+- Continue maintenance Fluticasone inhaler
+
+Follow-up:
+- Return in 3-5 days or sooner if symptoms worsen
+- Peak flow monitoring at home
+- Provided asthma action plan

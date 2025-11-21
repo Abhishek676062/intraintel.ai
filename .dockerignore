@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+ENV/
+vector_store/
+*.index
+*.pkl
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+extract_pdf.py
+Assessment for AI developer and candidates.pdf

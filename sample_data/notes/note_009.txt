@@ -1,0 +1,29 @@
+Patient: James Taylor
+Date: 2024-02-07
+
+Chief Complaint: Gastroesophageal reflux disease
+
+History of Present Illness:
+55-year-old male with heartburn and regurgitation for several months.
+Symptoms worse at night and after large meals.
+Tried over-the-counter antacids with minimal relief.
+
+Physical Examination:
+- Vital signs: Normal
+- Abdominal exam: Soft, non-tender
+- No epigastric tenderness
+
+Diagnosis: Gastroesophageal Reflux Disease (GERD)
+
+Treatment:
+- Prescribed Omeprazole 20mg once daily before breakfast
+- Advised lifestyle modifications:
+  * Elevate head of bed
+  * Avoid late meals
+  * Reduce caffeine and alcohol
+  * Weight loss recommended (current BMI 29)
+
+Follow-up:
+- Return in 6 weeks to assess response
+- Consider endoscopy if no improvement
+- Referred to nutritionist for dietary counseling

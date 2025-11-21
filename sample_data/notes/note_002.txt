@@ -1,0 +1,31 @@
+Patient: Jane Smith
+Date: 2024-01-18
+
+Chief Complaint: Type 2 Diabetes follow-up
+
+History of Present Illness:
+52-year-old female with history of Type 2 Diabetes Mellitus, here for routine follow-up.
+Reports good adherence to medication. Blood glucose levels have been stable.
+No recent hypoglycemic episodes.
+
+Physical Examination:
+- Blood Pressure: 128/82 mmHg
+- Weight: 165 lbs (down 3 lbs from last visit)
+- BMI: 27.5
+- Feet examination: No ulcers or neuropathy detected
+
+Lab Results:
+- HbA1c: 6.8% (improved from 7.2%)
+- Fasting glucose: 118 mg/dL
+
+Diagnosis: Type 2 Diabetes Mellitus, well-controlled
+
+Treatment:
+- Continue Metformin 1000mg twice daily
+- Continue lifestyle modifications
+- Encouraged continued weight loss efforts
+
+Follow-up:
+- Return in 3 months for HbA1c recheck
+- Continue home glucose monitoring
+- Annual eye exam scheduled

@@ -1,0 +1,27 @@
+Patient: Christopher Lee
+Date: 2024-02-13
+
+Chief Complaint: Seasonal allergies
+
+History of Present Illness:
+31-year-old male with seasonal allergic rhinitis.
+Symptoms include sneezing, nasal congestion, and itchy eyes.
+Symptoms worse in the morning and outdoors.
+
+Physical Examination:
+- Nasal mucosa: Pale and boggy
+- Eyes: Mild conjunctival injection
+- Lungs: Clear to auscultation
+
+Diagnosis: Allergic Rhinitis
+
+Treatment:
+- Prescribed Cetirizine 10mg daily
+- Fluticasone nasal spray twice daily
+- Advised to avoid outdoor activities during high pollen counts
+- Recommended saline nasal rinses
+
+Follow-up:
+- Return if symptoms not controlled
+- Consider allergy testing if poor response
+- May need referral to allergist

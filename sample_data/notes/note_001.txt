@@ -1,0 +1,27 @@
+Patient: John Doe
+Date: 2024-01-15
+
+Chief Complaint: Persistent cough and fever for 3 days
+
+History of Present Illness:
+The patient is a 45-year-old male presenting with a productive cough and fever up to 101°F. 
+Symptoms began 3 days ago. Patient reports some difficulty breathing and chest discomfort.
+
+Physical Examination:
+- Temperature: 101.2°F
+- Blood Pressure: 130/85 mmHg
+- Heart Rate: 88 bpm
+- Respiratory Rate: 20/min
+- Lung auscultation reveals crackles in the right lower lobe
+
+Diagnosis: Community-Acquired Pneumonia
+
+Treatment:
+- Prescribed Azithromycin 500mg daily for 5 days
+- Recommended rest and increased fluid intake
+- Advised to use acetaminophen for fever
+
+Follow-up:
+- Return in 3 days if symptoms worsen
+- Schedule follow-up appointment in 2 weeks
+- Chest X-ray ordered

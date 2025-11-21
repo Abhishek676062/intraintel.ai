@@ -1,0 +1,28 @@
+Patient: Michael Brown
+Date: 2024-01-25
+
+Chief Complaint: Lower back pain
+
+History of Present Illness:
+42-year-old male with acute onset of lower back pain after lifting heavy objects.
+Pain radiates to left leg. No bowel or bladder dysfunction.
+Pain rated 7/10, worsening with movement.
+
+Physical Examination:
+- Gait: Antalgic
+- Straight leg raise test: Positive on left at 45 degrees
+- Motor strength: 4/5 left ankle dorsiflexion
+- Reflexes: Diminished left ankle jerk
+
+Diagnosis: Lumbar Radiculopathy (L5-S1)
+
+Treatment:
+- Prescribed Ibuprofen 600mg three times daily
+- Cyclobenzaprine 10mg at bedtime for muscle spasm
+- Physical therapy referral
+- Advised activity modification and ice/heat therapy
+
+Follow-up:
+- Return in 2 weeks if no improvement
+- Consider MRI if symptoms persist
+- Instructed on proper lifting techniques

@@ -1,0 +1,31 @@
+Patient: Lisa Anderson
+Date: 2024-02-04
+
+Chief Complaint: Urinary tract infection symptoms
+
+History of Present Illness:
+48-year-old female with dysuria, frequency, and urgency for 2 days.
+Denies fever, flank pain, or hematuria.
+No recent UTIs in the past year.
+
+Physical Examination:
+- Temperature: 98.8°F
+- Abdomen: Soft, suprapubic tenderness
+- Costovertebral angle: No tenderness
+
+Lab Results:
+- Urinalysis: Positive for leukocyte esterase and nitrites
+- WBC: Numerous per high-power field
+- Urine culture: Sent to lab
+
+Diagnosis: Uncomplicated Urinary Tract Infection
+
+Treatment:
+- Prescribed Nitrofurantoin 100mg twice daily for 5 days
+- Advised increased fluid intake
+- Phenazopyridine for symptom relief
+
+Follow-up:
+- Call if symptoms not improving in 48 hours
+- Return if fever develops
+- Urine culture results in 2-3 days

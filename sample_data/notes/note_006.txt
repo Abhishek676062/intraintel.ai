@@ -1,0 +1,32 @@
+Patient: Sarah Wilson
+Date: 2024-01-28
+
+Chief Complaint: Annual physical examination
+
+History of Present Illness:
+29-year-old female presenting for routine annual check-up.
+No current complaints. Exercises regularly and maintains healthy diet.
+
+Physical Examination:
+- Blood Pressure: 118/76 mmHg
+- Heart Rate: 68 bpm
+- BMI: 22.1
+- General: Well-appearing, no acute distress
+
+Lab Results:
+- Complete Blood Count: Normal
+- Comprehensive Metabolic Panel: Normal
+- Thyroid Function: Normal
+- Lipid Panel: Optimal
+
+Diagnosis: Healthy adult, no acute issues
+
+Treatment:
+- Continue current lifestyle habits
+- Updated vaccinations (Tdap booster)
+- Discussed preventive health measures
+
+Follow-up:
+- Return in 1 year for next annual exam
+- Mammogram screening to begin at age 40
+- Continue routine dental and eye exams

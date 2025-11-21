@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  medical-notes-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - APP_HOST=0.0.0.0
+      - APP_PORT=8000
+      - VECTOR_DB_PATH=/app/vector_store
+    volumes:
+      - ./vector_store:/app/vector_store
+      - ./sample_data:/app/sample_data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

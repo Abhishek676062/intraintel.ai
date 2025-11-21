@@ -1,0 +1,31 @@
+Patient: Robert Johnson
+Date: 2024-01-20
+
+Chief Complaint: Hypertension management
+
+History of Present Illness:
+58-year-old male with hypertension for the past 5 years. Recently experiencing 
+occasional headaches. Home BP readings averaging 145/90.
+
+Physical Examination:
+- Blood Pressure: 148/92 mmHg (repeated: 146/90 mmHg)
+- Heart Rate: 76 bpm
+- Cardiovascular exam: Regular rate and rhythm, no murmurs
+
+Lab Results:
+- Kidney function: Normal
+- Electrolytes: Within normal limits
+- Lipid panel: Total cholesterol 220 mg/dL
+
+Diagnosis: Uncontrolled Hypertension
+
+Treatment:
+- Increased Lisinopril from 10mg to 20mg daily
+- Added Amlodipine 5mg daily
+- Advised to reduce sodium intake
+- Recommended regular exercise
+
+Follow-up:
+- Return in 2 weeks to reassess blood pressure
+- Continue home BP monitoring twice daily
+- Lifestyle counseling provided
